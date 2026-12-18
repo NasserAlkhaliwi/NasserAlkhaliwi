@@ -2,7 +2,15 @@
 
 Software and AI engineering, with a focus on full-stack development and applied AI.
 
-I hold a B.Sc. in Information Technology from King Abdulaziz University (2026) and completed the Generative AI Application Engineering Bootcamp at Tuwaiq Academy (2026). I am based in Jeddah, Saudi Arabia, and open to Software Engineer and AI Engineer roles.
+I hold a B.Sc. in Information Technology from King Abdulaziz University (2021–2026) and completed the Generative AI Application Engineering Using (LLMs) Bootcamp at Tuwaiq Academy (2026, 120 hours), where I was recognized as Student of the Week. I am based in Jeddah, Saudi Arabia, and open to Software Engineer and AI Engineer roles.
+
+## Experience
+
+**Freelance Software Developer** (self-employed, project-based, 2020–present)
+
+- Developed more than 30 custom Discord bots in Python.
+- Built frontends for more than five client website projects using React, Next.js, Tailwind CSS, HTML and CSS.
+- Progressively adopted AI-assisted development and automation workflows.
 
 ## What I work on
 
@@ -21,9 +29,9 @@ I hold a B.Sc. in Information Technology from King Abdulaziz University (2026) a
 
 ## Tech stack
 
-- **Languages:** Python, TypeScript, Java, C#, Swift, SQL, Rust (desktop app backend)
+- **Languages:** Python, JavaScript, TypeScript, Java, C#, Swift, SQL, HTML, CSS, Rust (desktop app backend)
 - **Backend:** FastAPI, REST API design, JWT authentication, background task queues
-- **Frontend:** React, Tailwind CSS
+- **Frontend:** React, Next.js, Tailwind CSS
 - **Data:** PostgreSQL, Redis, relational database design
 - **Desktop and games:** Tauri, Unity
 
