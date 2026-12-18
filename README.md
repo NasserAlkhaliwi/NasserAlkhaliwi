@@ -14,23 +14,23 @@ I hold a B.Sc. in Information Technology from King Abdulaziz University (2021–
 
 ## What I work on
 
-- **Full-stack web applications:** FastAPI backends with REST APIs and JWT authentication, React and Tailwind CSS frontends, PostgreSQL for relational data, and Redis for caching and background task queues.
-- **Applied AI:** research on retrieval-augmented generation (RAG) for Arabic, Arabic text simplification with generative AI, and AI-assisted development workflows built around multiple specialized coding agents.
+- **Full-stack web applications:** FastAPI backends with REST APIs and JWT authentication, React and Tailwind CSS frontends, PostgreSQL for relational data, and Redis.
+- **Applied AI:** LLM application engineering (Tuwaiq Academy bootcamp), Arabic text simplification with generative AI, and AI-assisted development since 2023, starting with ChatGPT and later moving to a Claude Code-based workflow built around multiple specialized coding agents.
 
 ## Selected projects
 
 | Project | What it is | Stack | Code |
 | --- | --- | --- | --- |
 | [Project Launcher](https://github.com/NasserAlkhaliwi/project-launcher) (2026) | Windows desktop app that keeps local coding projects in one window: detects Node and Python stacks, opens projects in VS Code or PyCharm, and runs and stops dev commands with live logs. | Tauri 2, Rust, React, TypeScript, Tailwind CSS | Public |
-| FCITR Portal (2026) | Graduation project, team lead. Portal that automates submission, routing and tracking of student requests, replacing a paper process. I designed and implemented the Sehhaty integration that validates medical reports to detect forged and duplicate submissions. | FastAPI, React, Tailwind CSS, PostgreSQL, Redis, JWT | Private team project |
-| Mizan (2026) | Research project on optimizing retrieval-augmented generation for Arabic generative AI: how Arabic content is retrieved and used to ground model responses. Delivered during the Tuwaiq Academy bootcamp. | Generative AI, RAG | Private |
-| Bayyin (2026) | Tool that rewrites specialized Arabic notes and news into simple, widely understood Arabic. Built during the Tuwaiq Academy bootcamp. | Generative AI | No public code |
+| MyFCITR Portal (2026) | University prototype built in the final semester by five teams of three developers. Portal extending the faculty site that automates submission, routing and tracking of student requests, replacing a paper process. My team built the medical leave and student transfer modules; I was the primary developer within the team. | FastAPI, React, Tailwind CSS, PostgreSQL, Redis, JWT, email notifications | Private team project |
+| Mizan (2026) | Private project from the Tuwaiq Academy Generative AI bootcamp, still in development. | Generative AI | Private |
+| Bayyan (2026) | Tool that rewrites specialized Arabic text into simple, widely understood Arabic. Completed during the Tuwaiq Academy bootcamp. | Generative AI | No public code |
 | [Unity 3D Platformer](https://github.com/NasserAlkhaliwi/unity-3d-platformer) (2023) | Learning project: a small 3D platformer prototype with camera-relative movement, coin collection, spike hazards, button-triggered animations and a Cinemachine camera. | Unity, C# | Public |
 
 ## Tech stack
 
 - **Languages:** Python, JavaScript, TypeScript, Java, C#, Swift, SQL, HTML, CSS, Rust (desktop app backend)
-- **Backend:** FastAPI, REST API design, JWT authentication, background task queues
+- **Backend:** FastAPI, REST API design, JWT authentication, email notifications
 - **Frontend:** React, Next.js, Tailwind CSS
 - **Data:** PostgreSQL, Redis, relational database design
 - **Desktop and games:** Tauri, Unity
